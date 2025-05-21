@@ -1,0 +1,76 @@
+what is Git and GitHub version control:
+
+version control system:
+new update lanch - some time its occur some problem that time we can use previous  working version can lanch- that is called version control.
+
+git :
+git is software.
+git is a version control system
+git used to collaborate on code (multiple user  can use sametime)
+
+github:
+github is a webbased Git repository hosting service
+
+GitHub Alternative:
+BitBucket
+GitBucket
+
+USING visual studio :
+
+improtant commands:
+1)git init --- install .git into local (desktop folder)
+
+copy or download file command:
+2)git clone https://github.com/sharmilarajayoghi/unix.git 
+
+Add command (modify,delete repository and files,add repository and files):
+3)git add file name
+(Or)
+ git add .
+(more than new file or repository add)
+
+example:
+git add text.txt
+
+
+commit command:
+once add files or repository must need to commit after that commit message writedown
+4)git commit -m "created test.txt file"
+
+push command:
+once commit file we need to push to origin main branch
+5)git push origin main
+
+some times branch name Master:
+6)git branchname -m main // created branch main
+
+branch switch command:
+6) git checkout branch1 // here switch to main branch to branch1
+
+status check command:
+7)git status
+
+branch check command:
+8)git branch -a // it will display current branch name
+
+new repository created to visual studio - then add to github - same process (add,commit,push but remote path added here)
+9)git remote add origin https://github.com/sharmilarajayoghi/unix.git
+
+change directory:
+10)cd directoryname
+
+merge commend:
+11)git merge branchname // which branch going to merge enter that branch name
+
+example: git merge branch1 //currently i am in  main branch but here merge to branch1 -(if you do any modify,edit something in branch1 all are merge to main branch)
+
+some time merge promission not given to all only access to manger that time you have craeted pull request to manger ,
+your manger once check your request and watch your modification after that merge the file and commit so it automatically added to main branch.
+12)pull request ---- click
+merege opition available
+
+some time same code same line modify the 3 person
+that time confilct occur.
+13)confilct - that 3 person send pull request to manger but manger analysis which one is correct that one set to that place after that mergae to main (so here recover to perfect match)
+
+
