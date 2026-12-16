@@ -1,37 +1,64 @@
-what is Git and GitHub version control:
+what is Git and GitHub , version control:
 
 version control :
   version control is a system used by software developer, to keep track and manage code over time.
 example:
 new update lanch - some time its occur some problem that time we can use previous  working version can lanch- that is called version control.
+---------------------------------------------------------------------------
 real life example:
-we can create photographer website:\
+we can create photographer website:
 1) first create home pagethen design login page
 2) Then you can upadate gallery and achivement section,
 finally update payment section version control keep track these changes ,you can go back earlier version whenever needed
 
-
+-------------------------------------------------------------------------------
 why do need version control tool:
 1) To keep tracking and manage code 
 2) To work together with other developer.
 3) To identify who made chenges.
 4) To avoid losing previous work.
 4) To restore previous chasnges, if any error occure.
-
-
-
+--------------------------------------------------------------------------
 git : git is popular tool, used to track code changes
 git is software.
 git is a version control system
 git used to collaborate on code (multiple user  can use sametime)
+----------------------------------------------
+why do need git:
+1) It is used to save different version project
+2)track the code changes
+3)restore the previous version if occurring any error 
+----------------------------------------------------------
 
-GitHub: GitHub is online platform repository, you can store and manage code and share the git projectsd.
+GitHub: GitHub is online platform repository, you can store and manage code and share the git projects. It is used to hosting repository
 github is a webbased Git repository hosting service
+--------------------------------------------------------
+why do need Github:
+1)used GitHub store the code and share the projects to other developer
+2) It is used to team members collabaration
+======================================================
+difference b/w Git and GitHub:
+git --->version control system, 
+tracks code changes,
+installed in your local computer 
+works locally,free and open source
 
+GitHub: online platform hosting repository, 
+it is used to store code and share the projects to other developers.
+access through the internet, and support team collabration
+free and some time paid plans
+=================================================
 GitHub Alternative:
 BitBucket
 GitBucket
-
+-------------------------------------------
+What is Repository:
+Repository is  storage location kind of folders, that contains all files related to projects.
+-----------------------------------------------------------------------------------------
+Local Repository:
+  1)local repository stored in your computer, manage to using Git, track changes ion your projects
+  2) Remote Repository: code stored in online platform like GitHub, It  allows share codes to developer. It helps term members collaborate 
+----------------------------------------------------------------------------------------------------------------
 USING visual studio :
 
 improtant commands:
