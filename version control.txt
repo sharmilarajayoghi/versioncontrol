@@ -1,14 +1,31 @@
 what is Git and GitHub version control:
 
-version control system:
+version control :
+  version control is a system used by software developer, to keep track and manage code over time.
+example:
 new update lanch - some time its occur some problem that time we can use previous  working version can lanch- that is called version control.
+real life example:
+we can create photographer website:\
+1) first create home pagethen design login page
+2) Then you can upadate gallery and achivement section,
+finally update payment section version control keep track these changes ,you can go back earlier version whenever needed
 
-git :
+
+why do need version control tool:
+1) To keep tracking and manage code 
+2) To work together with other developer.
+3) To identify who made chenges.
+4) To avoid losing previous work.
+4) To restore previous chasnges, if any error occure.
+
+
+
+git : git is popular tool, used to track code changes
 git is software.
 git is a version control system
 git used to collaborate on code (multiple user  can use sametime)
 
-github:
+GitHub: GitHub is online platform repository, you can store and manage code and share the git projectsd.
 github is a webbased Git repository hosting service
 
 GitHub Alternative:
